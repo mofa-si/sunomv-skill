@@ -2,7 +2,7 @@
 
 Agent skills and MCP config for [SunoMV](https://suno.bi?utm_source=github&utm_medium=sunomv-skill): turn a Suno song into a music video from Claude, ChatGPT, Cursor or any MCP client.
 
-**Status: preview.** The MCP server is at `https://suno.bi/api/mcp` (OAuth 2.1 + PKCE, or an `sk_mv_` key from [suno.bi/user/integration](https://suno.bi/user/integration)). The creation tools below are rolling out with the next suno.bi release; if your client only lists `list_my_mvs`, they are not live yet.
+The hosted MCP server is live at `https://suno.bi/api/mcp` (OAuth 2.1 + PKCE, or an `sk_mv_` API key from [suno.bi/user/integration](https://suno.bi/user/integration?utm_source=github&utm_medium=sunomv-skill)).
 
 Docs: [suno.bi/mcp](https://suno.bi/mcp?utm_source=github&utm_medium=sunomv-skill) · Skill page: [suno.bi/skills](https://suno.bi/skills?utm_source=github&utm_medium=sunomv-skill)
 
