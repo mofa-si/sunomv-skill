@@ -11,8 +11,8 @@
     {
       "name": "sunomv",
       "source": "./",
-      "description": "Turn a Suno song into a lyric music video, one approved step at a time, with the hosted SunoMV MCP server and the song-to-mv skill.",
-      "version": "0.2.1",
+      "description": "Turn a Suno song into a lyric music video powered by Meta Muse Video 2 (4-30s native stereo), one approved step at a time, with the hosted SunoMV MCP server, song-to-mv and muse-video-2 skills.",
+      "version": "0.3.0",
       "category": "productivity",
       "homepage": "https://suno.bi/skills?utm_source=claude-plugin&utm_medium=agent-plugin"
     }
